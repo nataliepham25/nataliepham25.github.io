@@ -75,12 +75,13 @@ export default function Portfolio() {
     {
       company: "iDASH360, Inc.",
       position: "Software Engineer",
-      duration: "2024 - Present",
+      duration: "2024 - 2025",
       description: [
-        "Implemented Cypress Testing on controllers to identify and mitigate UI bugs prior to production release, increasing user satisfaction rates by 7%",
-        "Developed a dynamic PowerPoint generation tool using Next.js, TypeScript, and Supabase (PostgreSQL), enabling users to import data via CSV, Excel, API, or manual entry with full CRUD functionality",
-        "Integrated custom and prebuilt PowerPoint templates with interactive UI elements, allowing users to visually define chart/table placement areas",
-        "Spearheaded user research and stakeholder interviews to shape feature requirements and prioritize roadmap, directly influencing sprint planning and backlog refinement sessions"
+        "Engineered a Generative UI system using Next.js and TypeScript that streams LLM responses into pixel-perfect, interactive slide decks, solving complex state management challenges for non-deterministic content.",
+        "Built high-performance data visualization modules (charts, interactive maps) that handle complex datasets, optimizing rendering speed for a seamless user experience while strictly adhering to WCAG 2.1 accessibility standards.",
+        "Architected internal agentic workflows (using Claude Code) to automate QA testing, effectively building tools for builders that reduced manual engineering review cycles by 40%.",
+        "Led cross-functional sprints (weekly planning with product, design, and engineering stakeholders), delivering prioritized marketing-driven features faster.",
+        "Automated release pipelines, cutting manual deployment time by 30% and ensuring more reliable production rollouts."
       ],
       technologies: ["Next.js", "TypeScript", "Supabase", "PostgreSQL", "Cypress"],
     },
