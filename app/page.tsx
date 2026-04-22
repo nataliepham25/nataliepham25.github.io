@@ -73,6 +73,16 @@ export default function Portfolio() {
 
   const experiences = [
     {
+      company: "NHAU Culture",
+      position: "Web Developer + Co-Creator",
+      duration: "2025 - Present",
+      description: [
+        "Designed and built nhauculture.com in Next.js and TypeScript for a Vietnamese cocktail pop-up series in NYC.",
+        "Coordinated with partner organizations including Asian Creatives Club, Jiaba Supper Club, Fuzhou Sisters, Nin Hao."
+      ],
+      technologies: ["Next.js", "TypeScript"],
+    },
+    {
       company: "iDASH360, Inc.",
       position: "Software Engineer",
       duration: "2024 - 2025",
@@ -154,7 +164,7 @@ export default function Portfolio() {
             <h2 className="text-3xl font-bold text-white mb-6">About Me</h2>
             <div className="bg-gray-900 rounded-lg p-6 mb-8">
               <p className="text-gray-300 text-lg leading-relaxed mb-4">
-                hello! i am a passionate software engineer with a strong background in web development. i have passions and experience in machine learning and product management. i have worked on many different projects cross-functionally and defined product requirements for new features to stakeholders. 
+                hello! i am a passionate software engineer with a strong background in web development. i have passions and experience in machine learning and product management. i have worked on many different projects cross-functionally and defined product requirements for new features to stakeholders. i am always curating new ideas and i am currently working on a review aggregator. 
               </p>
               <p className="text-gray-300 text-lg leading-relaxed">
                 when i am not coding, you can find me exploring new technologies, exploring new cafes, making matcha/coffee content, and mindlessly scrolling through twitter. 
