@@ -7,7 +7,7 @@
         "build": "next build && cp -r out/* . 2>/dev/null || true",
         "start": "next start",
         "lint": "next lint",
-        "deploy": "next build && cp -r out/* . 2>/dev/null || true"
+        "deploy": "next build && touch out/.nojekyll && npx gh-pages -d out --dotfiles"
     },
     "dependencies": {
         "@hookform/resolvers": "^3.9.1",
@@ -64,6 +64,7 @@
         "@types/node": "^22",
         "@types/react": "^19",
         "@types/react-dom": "^19",
+        "gh-pages": "^6.3.0",
         "postcss": "^8.5",
         "tailwindcss": "^3.4.17",
         "typescript": "^5"
