@@ -62,8 +62,8 @@ function useMagnetic(ref: React.RefObject<HTMLElement | null>) {
 // e.g. "https://open.spotify.com/track/xxxx"
 // ─────────────────────────────────────────────
 const TRACKS = [
-  { title: 'Espresso', artist: 'Sabrina Carpenter', url: 'https://open.spotify.com/track/2qSkIjg1o9h3YT9RAgYN75' },
-  { title: 'Lunch', artist: 'Billie Eilish', url: 'https://open.spotify.com/track/1BxfuPKGuaTgP7aM0Bbdwr' },
+  { title: 'FYA', artist: 'BTS', url: 'https://open.spotify.com/track/0KmrKOdScRDVYwWS8hkkdv?si=7c1bf0c8c7ae403d' },
+  { title: 'like JENNIE', artist: 'JENNIE', url: 'https://open.spotify.com/track/0fK7ie6XwGxQTIkpFoWkd1?si=a2c62e27bac84585' },
   { title: 'Good Luck, Babe!', artist: 'Chappell Roan', url: 'https://open.spotify.com/track/0WbMK4wrZ1wFSty9F7FCgu' },
   { title: 'Girl, so confusing', artist: 'Charli xcx', url: 'https://open.spotify.com/track/6PXmCVBRLr2HgkIJjmLCn5' },
   { title: 'Stargazing', artist: 'Myles Smith', url: 'https://open.spotify.com/track/5cgnIVGSCkgnshUFsNUbil' },
